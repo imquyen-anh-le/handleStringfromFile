@@ -1,0 +1,7 @@
+C:\Users\user\OneDrive\C#\so nguyen to\bin\Debug\so nguyen to.exe.config
+C:\Users\user\OneDrive\C#\so nguyen to\bin\Debug\so nguyen to.exe
+C:\Users\user\OneDrive\C#\so nguyen to\bin\Debug\so nguyen to.pdb
+C:\Users\user\OneDrive\C#\so nguyen to\obj\Debug\so nguyen to.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\C#\so nguyen to\obj\Debug\so nguyen to.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\C#\so nguyen to\obj\Debug\so nguyen to.exe
+C:\Users\user\OneDrive\C#\so nguyen to\obj\Debug\so nguyen to.pdb
